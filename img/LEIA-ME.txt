@@ -1,0 +1,12 @@
+Coloque aqui as imagens dos temas. O jogo usa automaticamente; sem imagem, aparece a ilustração padrão.
+
+Nomes dos arquivos (pode ser .jpg, .png, .webp ou .jpeg):
+  naruto.jpg
+  op.jpg        (One Piece)
+  anime.jpg
+  pokemon.jpg
+  nfl.jpg       (Futebol americano)
+  geral.jpg
+  mix.jpg       (Tudo misturado, só no botão)
+
+Dica: imagens largas (paisagem) ficam melhores. O jogo escurece um pouco o lado esquerdo pra o texto continuar legível.

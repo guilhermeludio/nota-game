@@ -11,7 +11,7 @@ Jogo de festa em uma página HTML: o jogo sorteia uma nota de 0 a 10 e uma pergu
 
 ## Temas
 
-Naruto, One Piece (até Wano), Anime, Pokémon, Futebol americano, Geral e Tudo misturado: são 1.685 perguntas no total. Algumas perguntas são de escolher um lado e mostram o que 0 e 10 significam.
+Naruto, One Piece (até Wano), Anime, Pokémon, Futebol americano, Geral e Tudo misturado: são 1.635 perguntas no total. Em cada tema, as melhores (veja TOP30.md) saem primeiro.
 
 ## Rodando
 
